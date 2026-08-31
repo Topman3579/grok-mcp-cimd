@@ -1,0 +1,19 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Topman3579/grok-mcp-cimd@main/elevenlabs-client.json",
+  "client_name": "Grok CLI (TOPMANIDMB)",
+  "client_uri": "https://grok.x.ai",
+  "redirect_uris": [
+    "http://127.0.0.1:8764/callback",
+    "http://localhost:8764/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native",
+  "scope": "convai_read convai_write text_to_speech speech_history_read flows image_video_generation"
+}
